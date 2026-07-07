@@ -1,0 +1,59 @@
+# Credits as text samples
+
+- [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
+
+### [Gnonnas Pedro & His Dadjes Band - Roi De L'Agbadja Moderne 1974-1983 (Analog Africa Nr. 40) ](https://analogafrica.bandcamp.com/album/gnonnas-pedro-his-dadjes-band-roi-de-lagbadja-moderne-1974-1983-analog-africa-nr-40)
+
+```
+Graphic Design:
+Yacine Blaiech (Mogli Studio)
+
+Mastering:
+Nick Robbins (Soundmastering)
+
+Liner Notes:
+Samy Ben Redjeb
+
+Text Editing:
+Jesse Simon
+
+Special Thanks to:
+Gilles Gnonnas, Hugette Gnonnas and Sebastian Mann 
+```
+
+## [PERSONA5 Special Big Band Concert](https://vgmdb.net/album/158368?__cf_chl_f_tk=rljhqv5d.U37J42T9EuPnIBbyXkTJT3wWzpFuuIlzsg-1783444958-1.0.1.1-rmi2553Hu0l8_8yo_Jz3wix9amtQq9u9m_Zwxl8aeuo)
+
+Actually HTML, with links
+
+```
+Arranger	Charlie Rosen
+Music Director	Charlie Rosen
+Conductor	Charlie Rosen
+Original Composer	Shoji Meguro
+Lyrics	Benjamin Franklin, Rike Schmalz, Lotus Juice, Shigeo Komori
+Vocal	Lyn
+Alto Sax 1	Andrew Gould
+Alto Sax 2	Luna Watanabe
+Tenor Sax 1	Zac Zinger
+Tenor Sax 2	Yu Kuga
+Baritone Sax	Kei Suzuki
+Trumpet 1	Bryan Davis
+Trumpet 2	Eric Miyashiro
+Trumpet 3	Hajime Gushiken
+Trumpet 4	Chihiro Yamazaki
+Trombone 1	Jimmy O'Connell
+Trombone 2	Eijiro Nakagawa
+Trombone 3	Naoki Fujimura
+Bass Trombone	Mizuki Ogura
+Guitar	Jun Kajiwara
+Bass	Julia Adamy
+Drum Set	Jared Schonig
+Violin (concert master)	Tomoko Akaboshi
+Violin 1	Shiori Nishihara
+Violin 2	Miho Chigyo, Natsumi Okimasu
+Viola	Naoko Kakutani, Mikiyo Kikuchi
+Cello	Tomoki Tai
+Piano	Matthew Whitaker
+Keyboard	Matthew Whitaker
+Chorus	MarSA, Chihiro Takahashi
+```
