@@ -57,3 +57,30 @@ Piano	Matthew Whitaker
 Keyboard	Matthew Whitaker
 Chorus	MarSA, Chihiro Takahashi
 ```
+
+## [Money Money](https://en.touhouwiki.net/wiki/Money_Money)
+
+```
+Arrangement
+    ACTRock
+    Stack
+    ねこ☆まんじゅう
+    Stack Bros.
+Lyrics
+    ACTRock
+    Stack
+Vocals
+    Stack
+Illustration
+    原之
+Design
+    Stack
+Mastering
+    Takeo Kira(TEMAS)
+Mixing
+    Stack Bros.
+Guitar
+    Stack Bros.
+Promotional Video
+    カフウ
+```
