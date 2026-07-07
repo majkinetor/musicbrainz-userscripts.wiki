@@ -2,7 +2,7 @@
 
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
-### [Gnonnas Pedro & His Dadjes Band - Roi De L'Agbadja Moderne 1974-1983 (Analog Africa Nr. 40) ](https://analogafrica.bandcamp.com/album/gnonnas-pedro-his-dadjes-band-roi-de-lagbadja-moderne-1974-1983-analog-africa-nr-40)
+## [Gnonnas Pedro & His Dadjes Band - Roi De L'Agbadja Moderne 1974-1983 (Analog Africa Nr. 40) ](https://analogafrica.bandcamp.com/album/gnonnas-pedro-his-dadjes-band-roi-de-lagbadja-moderne-1974-1983-analog-africa-nr-40)
 
 ```
 Graphic Design:
