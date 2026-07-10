@@ -1,5 +1,18 @@
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
+## [Froots - Afrodizz](https://afrodizz.bandcamp.com/album/froots)
+
+```
+Produced by: Gabriel Aldama
+Coproduced by: Jean-Phi Goncalves & François Plante
+Recording, mix & mastering @ Studio D.A.Q.
+Recorded by: Eric Lauzon
+Mixed by: Borza Ghomeski, Eric Lauzon & Gabriel Aldama
+Pre-mastering: CRISTO
+Final mastering: Borza Ghomeski
+Photo: Shannon Hanssen
+```
+
 ## [Gnonnas Pedro & His Dadjes Band - Roi De L'Agbadja Moderne 1974-1983](https://analogafrica.bandcamp.com/album/gnonnas-pedro-his-dadjes-band-roi-de-lagbadja-moderne-1974-1983-analog-africa-nr-40)
 
 ```
