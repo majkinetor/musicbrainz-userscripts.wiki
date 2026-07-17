@@ -1,5 +1,21 @@
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
+## [a bullet a lever a key](https://gavincastleton.bandcamp.com/album/a-bullet-a-lever-a-key-2007)
+
+```
+Gavin Castleton - Vocals, Keys, Sequencing, Additional percussion
+Scott Roddick - Bass
+Cameron Brennan - Guitar on track 1
+Steve Geuting - Guitar on track 2-7
+Skrobot - Drums on tracks 1, 3, 4, and 7
+Adam Hanson - Drums on tracks 2, 5, and 6
+Atticus Cole - Percussion
+Recorded by Rob Pemberton
+Mixed by Rob Pemberton
+Mastered by Mark Donahue
+Cover photo by Jaime Lowe with art direction by Alexander Barton 
+```
+
 ## [Froots - Afrodizz](https://afrodizz.bandcamp.com/album/froots)
 
 ```
