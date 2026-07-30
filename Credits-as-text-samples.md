@@ -1,3 +1,5 @@
+This page contains samples of unstructured credits on various sites. The goal is to collect enough representative samples so that flexible and fast pattern based matching can be constructed
+
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
 ## [a bullet a lever a key](https://gavincastleton.bandcamp.com/album/a-bullet-a-lever-a-key-2007)
