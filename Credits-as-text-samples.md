@@ -2,6 +2,15 @@ This page contains samples of unstructured credits on various sites. The goal is
 
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
+## [Love Warrior’s Anthem](https://kwashibu.bandcamp.com/album/love-warrior-s-anthem)
+
+```
+Kwame Yeboah - Keys, Guitar, Piano, Hammond
+Ben Abarbanel-Wolff - Saxophone, Flute
+Giuseppe "Big Finga" Coppola - Drums, Persussion
+Eric Owusu - Percussion 
+```
+
 ## [orbits](https://thecirclingsun.bandcamp.com/album/orbits)
 
 ```
