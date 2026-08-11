@@ -2,6 +2,49 @@ This page contains samples of unstructured credits on various sites. The goal is
 
 - [Discussion](https://github.com/majkinetor/musicbrainz-userscripts/discussions/258)
 
+## [orbits](https://thecirclingsun.bandcamp.com/album/orbits)
+
+```
+THE CIRCLING SUN
+Cameron Allen - Flute and Tenor Saxophone
+Jong-Yun (J.Y.) Lee - Flute Alto, Tenor, Baritone and Soprano Saxophones, Bass Clarinet, Clarinet
+Ben Turua - Acoustic Bass
+Joe Kaptein - Piano, Fender Rhodes Electric Piano, Synthesizer, Guitar
+Finn Scholes - Trumpet, Flugelhorn, Vibraphone, Tuba, Trombone, Marimba
+Julien Dyne - Drums and Percussion
+Kenny Sterling - Additional Percussion, Synthesizer, Choir Direction & Lyrics
+
+SPECIAL GUESTS
+John Bell - Tenor Horn, Cornet (A2, B3)
+Daniel Ryland - Guitar (A4)
+Cory Champion - Korg MS-20, Buchla Modular Synthesizer (All tracks)
+Brandon Haru - Prophet Synthesizer (All tracks)
+Semisi Ma'ia'i - Choir Lyrics (A4)
+
+Featuring THE LOVE AFFINITY CHOIR
+Kenny Sterling, Summer Vee, Crystal Chen , Semisi Ma'ia'i, Abigail Aroha Jensen, Carla Camilleri Samara Alofa, Navakatoa Tekela-Pule, Emily Fe'ao
+
+RECORDED at:
+Broome Recordings -Tāmaki Makaurau, Aotearoa by Tom Broome
+
+ADDITIONAL TRACKS RECORDED At:
+The Audio Foundation -Tamaki Makaurau, Aotearoa by Matt Gunn
+
+PERCUSSION / SYNTHESIZER & ADDITIONAL OVERDUBS RECORDED at:
+Julien Dyne's Studio - Tamaki Makaurau, Aotearoa.
+
+Produced, Arranged, Mixed by Julien Dyne
+
+Co Production (MIZU) & Choir Lyrics / Direction by Kenny Sterling
+
+Artwork: Matt Hunter & Julien Dyne
+Design: Matt Hunter
+Mastering & Lacquers: Frank Merritt, The Carvery
+Pressing: Garcia & Co
+license
+all rights reserved 
+```
+
 ## [a bullet a lever a key](https://gavincastleton.bandcamp.com/album/a-bullet-a-lever-a-key-2007)
 
 ```
