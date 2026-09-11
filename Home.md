@@ -2,5 +2,8 @@
 
 ## Stress test
 
-- [Cover](https://musicbrainz.org/release/682aa204-abf5-49a0-8e63-7f663b1c285c/cover-art)
-- [Credit](https://musicbrainz.org/release/db6b1524-2e48-4c7a-9afd-db328277b009)
+- Covers
+    - [Putumayo Presents Calypso: Vintage Songs from the Caribbean](https://musicbrainz.org/release/682aa204-abf5-49a0-8e63-7f663b1c285c/cover-art) (36 covers, 100+MB)
+    - [Nuggets: Original Artyfacts From the First Psychedelic Era, 1965–1968](https://musicbrainz.org/release/7beb47e7-f54b-46a3-a570-7fe932f0e350/cover-art) (133 covers)
+- Credits
+    - [The Complete Miles Davis at Montreux: 1973–1991](https://musicbrainz.org/release/db6b1524-2e48-4c7a-9afd-db328277b009)
