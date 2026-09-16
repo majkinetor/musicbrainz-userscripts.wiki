@@ -1,5 +1,11 @@
 # Wiki
 
+## Notes
+
+### Auto Edit on test
+
+Go to edit user page, remove disabled attribute on account admin, make yourself admin, make yourself auto-editor
+
 ## Stress test
 
 - Art Station
