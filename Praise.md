@@ -14,3 +14,6 @@ IvanDobsky at [MB forum](https://community.metabrainz.org/t/credit-hoarder-users
 
 Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/32)
 > The Script is very mighty, comfortable and practical.
+
+[tigerman325](https://community.metabrainz.org/u/tigerman325) at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/47)
+> This script is freaking awesome with Discogs
