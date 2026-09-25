@@ -10,3 +10,7 @@ IvanDobsky at [MB forum](https://community.metabrainz.org/t/credit-hoarder-users
 
 [edpixel09](https://community.metabrainz.org/u/redpixel09) at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/3)
 > This script is incredible, I have been wanting something like this since, well I guess since I joined MB earlier this year. No more manually adding each and every credit relationship, this does it for me! I’ll have to do more testing with it, but so far it worked perfectly on the one release I tried it on.
+
+
+Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/32)
+> The Script is very mighty, comfortable and practical.
