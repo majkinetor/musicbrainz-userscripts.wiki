@@ -16,3 +16,6 @@ Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-us
 
 [tigerman325](https://community.metabrainz.org/u/tigerman325) at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/47)
 > This script is freaking awesome with Discogs
+
+[vzell](https://community.metabrainz.org/u/vzell) at [MB forum](https://community.metabrainz.org/t/mammoth-userscript/815076/2)
+> If you go on like this you make almost all other userscripts obsolete :slight_smile:
