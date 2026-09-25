@@ -7,3 +7,6 @@ IvanDobsky at [MB forum](https://community.metabrainz.org/t/credit-hoarder-users
 > I like how it lets you decide how to handle things that don’t match. And then putting everything into place on the page so I can then give a final check, adjust, tweak. Excellent.
 > Even the little niceness of closing the extra tab that you open when adding a new artist. Neat. Normally after adding a release like that I have 50+ tabs left open.  :laughing:
 > Big time saver. Thank you for the hours you will save of my future edits.
+
+[edpixel09](https://community.metabrainz.org/u/redpixel09) at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/3)
+> This script is incredible, I have been wanting something like this since, well I guess since I joined MB earlier this year. No more manually adding each and every credit relationship, this does it for me! I’ll have to do more testing with it, but so far it worked perfectly on the one release I tried it on.
