@@ -19,3 +19,7 @@ Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-us
 
 [vzell](https://community.metabrainz.org/u/vzell) at [MB forum](https://community.metabrainz.org/t/mammoth-userscript/815076/2)
 > If you go on like this you make almost all other userscripts obsolete
+
+
+Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1555002554977624125)
+> Scout is my fav :)
