@@ -11,6 +11,9 @@ IvanDobsky at [MB forum](https://community.metabrainz.org/t/credit-hoarder-users
 [edpixel09](https://community.metabrainz.org/u/redpixel09) at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/3)
 > This script is incredible, I have been wanting something like this since, well I guess since I joined MB earlier this year. No more manually adding each and every credit relationship, this does it for me! 
 
+chaban-mb at [Github issue](https://github.com/majkinetor/musicbrainz-userscripts/issues/630#issuecomment-5876661634)
+> Art Station is better than native uploader in every regard
+
 Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-userscript/815063/32)
 > The Script is very mighty, comfortable and practical.
 
