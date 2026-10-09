@@ -12,7 +12,7 @@ IvanDobsky at [MB forum](https://community.metabrainz.org/t/credit-hoarder-users
 > This script is incredible, I have been wanting something like this since, well I guess since I joined MB earlier this year. No more manually adding each and every credit relationship, this does it for me! 
 
 oblaka at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1558115358894854315)
-> This is epic
+> This is epic. @majkinetor: maybe I'm dreaming but I think musicbrainz has a very bright future...
 
 chaban-mb at [Github issue](https://github.com/majkinetor/musicbrainz-userscripts/issues/630#issuecomment-5876661634)
 > Art Station is better than native uploader in every regard
