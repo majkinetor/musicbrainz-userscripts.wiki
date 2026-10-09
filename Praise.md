@@ -24,5 +24,5 @@ Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-us
 > If you go on like this you make almost all other userscripts obsolete
 
 
-Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1555002554977624125)
-> Scout is my fav :)
+Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1558113217689948251)
+> majkinetor scripts are awesome! It does everything (except coffee... for now)
