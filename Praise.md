@@ -37,4 +37,4 @@ mudcrow at Discord
 
 > Credit Hoarder: this not so good. It does save me time in typing, as I add every AR I can,  but I feel I'm losing time overall, with how much time I spend correcting and checking everything (deletes a whole paragraph complaining about how bad it is, when it could be so much more).
 
-*NOTE*: Coming from this guy, this is actually a praise. In the same topic he actually said _"Set recording comments for a release: This is the best script ever written. I feel I've lost years of my live, opening every bloody recording one at a time and typing out info in the disambiguation comment again and again and again."_ He shold have used Falcon which does that in seconds, but its probaly for the best he did not 🥇 
+*NOTE*: Coming from this guy, this is actually a praise. In the same topic he actually said _"Set recording comments for a release: This is the best script ever written. I feel I've lost years of my live, opening every bloody recording one at a time and typing out info in the disambiguation comment again and again and again."_ He should have used Falcon which does that in seconds, but its probaly for the best he did not 🥇 
