@@ -26,6 +26,9 @@ Schwarzwalder at [MB forum](https://community.metabrainz.org/t/credit-hoarder-us
 [vzell](https://community.metabrainz.org/u/vzell) at [MB forum](https://community.metabrainz.org/t/mammoth-userscript/815076/2)
 > If you go on like this you make almost all other userscripts obsolete
 
+vzell at [MB forum](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/11?u=majkinetor)
+> Amazing…, I’m learning everyday something new from you/C and your git issues/history and try to feed it in my userscript (new version about to be released soon) .. thx @majkinetor you ROCK
+
 
 Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1558113217689948251)
 > majkinetor scripts are awesome! It does everything (except coffee... for now)
