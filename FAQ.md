@@ -22,7 +22,7 @@ String Theory covers most of what Harmony does, and a lot more. The main differe
 
 Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and what's missing is release consolidation in Mission Control.
 
-The two also work together. Falcon complements Harmony, and First Contact can send platform releases to it.
+The two also work together. [Falcon complements Harmony](https://github.com/majkinetor/musicbrainz-userscripts/blob/main/userscripts/falcon/README.md#from-harmony), and First Contact can send platform releases to it.
 
 ## How do I report an issue?
 
@@ -32,5 +32,5 @@ To discuss rather than report, use [GitHub discussions](https://github.com/majki
 
 ## What else should I know?
 
-Read the documentation. String Theory has a huge number of features. Tooltips explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
+Read the [documentation](https://github.com/majkinetor/musicbrainz-userscripts/releases/latest/download/String_Theory.pdf). String Theory has a huge number of features. Tooltips explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
 
