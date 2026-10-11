@@ -1,27 +1,31 @@
-
-
 # FAQ
 
-## Shold I use standalone userscripts or String Theory?
+## Should I use the standalone userscripts or String Theory?
 
-You should use String Theory. There is per-script on/off toggle in manager menu (see issue [#693](https://github.com/majkinetor/musicbrainz-userscripts/issues/693)). Entire bundle is not big and you have to install only one userscript instead of dozen. Standalone userscripts are not going away as they are used for development so you can count of them too. This mostly makes sense if you want just one of them.
+Use String Theory. The bundle is small, you install one userscript instead of a dozen, and you can still turn each script on or off from the userscript manager's menu (see [#693](https://github.com/majkinetor/musicbrainz-userscripts/issues/693)).
 
-## What other userscripts do I need with String Theory?
+The standalone userscripts aren't going away, because development happens in them, so you can rely on them too. They mostly make sense if you only want one or two of them.
 
-You generally don't need anything else. The time of userscript fragmentation is over. If there is something that is very useful to multiple editors, request it as a feature in String Theory and there is a good chance I will add it, rather then installing other userscripts. 
+## What other userscripts do I need alongside String Theory?
+
+Generally none. The days of userscript fragmentation are over. If something would be useful to many editors, request it as a String Theory feature rather than installing yet another userscript. There's a good chance I'll add it.
 
 ## How is this made?
 
-String Theory is made openly on Github. I design the features and architecture of the system. Team of AI agents is writting the code. We both write specifications. There are number of other community memembers involved in suggestions and testing. There are hundreeds of detailed issues and discussions, it is covered by huge number of automatic tests, has continious integration and various automation on different project levels. You can even ocassionaly chat with my bots on the issues (be nice.
+String Theory is developed in the open on GitHub. I design the features and the architecture, a team of AI agents writes the code, and we write the specifications together. A number of community members help with suggestions and testing.
 
-## How does it compare to Harmony
+The project has hundreds of detailed issues and discussions, a large suite of automated tests, continuous integration, and automation at every level. You may even get to chat with my bots on the issues (be nice).
 
-String Theory has almost all of the features of Harmony and much more. The main difference is that ST runs on your own machine so it is not subject to regional limitations of Harmony server or any issues it may have. The other difference is that Harmony has a better support for Spotify - access to its API requires developer subscription which ST can't use. I don't think that is an issue because ST still partially supports most of it apart from release consolidation in Mission Control.
+## How does it compare to Harmony?
 
-ST supplements Harmony via Falcon and First Contact can send platform releases to it.
+String Theory covers most of what Harmony does, and a lot more. The main difference is that String Theory runs on your own machine, so it isn't affected by Harmony's regional limitations or server outages.
 
-## What other things should I know
+Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and the main gap is release consolidation in Mission Control.
 
-You should read the documentation - there are gazilion of features in ST. Tooltips are important and explain everything. Right mouse clicks are used on many places. If you think you need something in ST, it probably has it.
+The two also work together. Falcon complements Harmony, and First Contact can send platform releases to it.
 
-And if you think you don't like it, its not about ST, its about you. :) 
+## What else should I know?
+
+Read the documentation. String Theory has a huge number of features. Tooltips matter because they explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
+
+And if you don't like it, it's not String Theory, it's you. :)
