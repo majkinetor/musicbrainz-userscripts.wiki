@@ -28,7 +28,7 @@ The two also work together. Falcon complements Harmony, and First Contact can se
 
 Open an [issue on GitHub](https://github.com/majkinetor/musicbrainz-userscripts/issues/new). Every script's config window has a **Log** tab: turn **debug** on, reproduce the problem, then **⧉ Copy** the log. It comes out as Markdown, ready to paste into the issue.
 
-To discuss rather than report, use the [String Theory thread](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/18) on the MusicBrainz forum.
+To discuss rather than report, use [GitHub discussions](https://github.com/majkinetor/musicbrainz-userscripts/discussions) and the [String Theory thread](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/18) on the MusicBrainz forum.
 
 ## What else should I know?
 
