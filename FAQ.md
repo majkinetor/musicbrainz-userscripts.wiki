@@ -20,12 +20,11 @@ The project has hundreds of detailed issues and discussions, a large suite of au
 
 String Theory covers most of what Harmony does, and a lot more. The main difference is that String Theory runs on your own machine, so it isn't affected by Harmony's regional limitations or server outages.
 
-Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and the main gap is release consolidation in Mission Control.
+Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and what's missing is release consolidation in Mission Control.
 
 The two also work together. Falcon complements Harmony, and First Contact can send platform releases to it.
 
 ## What else should I know?
 
-Read the documentation. String Theory has a huge number of features. Tooltips matter because they explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
+Read the documentation. String Theory has a huge number of features. Tooltips explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
 
-And if you don't like it, it's not String Theory, it's you. :)
