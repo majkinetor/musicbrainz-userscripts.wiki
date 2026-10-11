@@ -24,6 +24,12 @@ Harmony's Spotify support is better. Spotify's API needs a developer subscriptio
 
 The two also work together. Falcon complements Harmony, and First Contact can send platform releases to it.
 
+## How do I report an issue?
+
+Open an [issue on GitHub](https://github.com/majkinetor/musicbrainz-userscripts/issues/new). Every script's config window has a **Log** tab: turn **debug** on, reproduce the problem, then **⧉ Copy** the log. It comes out as Markdown, ready to paste into the issue.
+
+To discuss rather than report, use the [String Theory thread](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/18) on the MusicBrainz forum.
+
 ## What else should I know?
 
 Read the documentation. String Theory has a huge number of features. Tooltips explain almost everything, and right-click does something in many places. If you think you need something, String Theory probably already has it.
