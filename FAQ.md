@@ -14,23 +14,23 @@ Generally none. The days of userscript fragmentation are over. If something woul
 
 String Theory is developed in the open on GitHub. I design the features and the architecture, a team of AI agents writes the code, and we write the specifications together. A number of community members help with suggestions and testing.
 
-The project has hundreds of detailed issues and discussions, a large suite of automated tests, continuous integration, and automation at every level. You may even get to chat with my bots on the issues (be nice).
+The project has hundreds of detailed issues and discussions, a large suite of automated tests and continuous integration. You may even get to chat with my bots on the issues (be nice).
 
 ## How does it compare to Harmony?
 
-String Theory covers most of what Harmony does, and a lot more. The main difference is that String Theory runs on your own machine, so it isn't affected by Harmony's regional limitations or server outages.
+String Theory covers most of what Harmony does, and a lot more. It runs on your own machine, so it isn't affected by Harmony's regional limitations or server outages.
 
-Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and what's missing is release consolidation in Mission Control.
+Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters: String Theory still covers most Spotify use, and what's missing is release consolidation in Mission Control.
 
 The two also work together. [Falcon complements Harmony](https://github.com/majkinetor/musicbrainz-userscripts/blob/main/userscripts/falcon/README.md#from-harmony), and First Contact can send platform releases to it.
 
-The String Theory way to do what you'd do in Harmony: on a supported platform's album page, First Contact sends the release to Mission Control, which consolidates it across every other platform it can find. Adding the consolidated release opens the MusicBrainz release editor, where Apollo Editor matches the artists and recordings automatically. When you save, you're back in Mission Control to finish the rest.
+In String Theory, the same job goes like this: on a supported platform's album page, First Contact sends the release to Mission Control, which consolidates it across every other platform it can find. Adding the consolidated release opens the MusicBrainz release editor, where Apollo Editor matches the artists and recordings automatically. When you save, you're back in Mission Control to finish.
 
 ## How do I report an issue?
 
 Open an [issue on GitHub](https://github.com/majkinetor/musicbrainz-userscripts/issues/new). Every script's config window has a **Log** tab: turn **debug** on, reproduce the problem, then **⧉ Copy** the log. It comes out as Markdown, ready to paste into the issue.
 
-To discuss rather than report, use [GitHub discussions](https://github.com/majkinetor/musicbrainz-userscripts/discussions) and the [String Theory thread](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/18) on the MusicBrainz forum.
+For questions and ideas, use [GitHub discussions](https://github.com/majkinetor/musicbrainz-userscripts/discussions) or the [String Theory thread](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/18) on the MusicBrainz forum.
 
 ## What else should I know?
 
