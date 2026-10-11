@@ -20,6 +20,8 @@ The project has hundreds of detailed issues and discussions, a large suite of au
 
 String Theory covers most of what Harmony does, and a lot more. The main difference is that String Theory runs on your own machine, so it isn't affected by Harmony's regional limitations or server outages.
 
+The String Theory way to do what you'd do in Harmony: on a supported platform's album page, First Contact sends the release to Mission Control, which consolidates it across every other platform it can find. Adding the consolidated release opens the MusicBrainz release editor, where Apollo Editor matches the artists and recordings automatically. When you save, you're back in Mission Control to finish the rest.
+
 Harmony's Spotify support is better. Spotify's API needs a developer subscription, which String Theory can't use. That rarely matters in practice: String Theory still covers most Spotify use, and what's missing is release consolidation in Mission Control.
 
 The two also work together. [Falcon complements Harmony](https://github.com/majkinetor/musicbrainz-userscripts/blob/main/userscripts/falcon/README.md#from-harmony), and First Contact can send platform releases to it.
