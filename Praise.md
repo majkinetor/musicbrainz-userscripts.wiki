@@ -33,10 +33,6 @@ vzell at [MB forum](https://community.metabrainz.org/t/string-theory-and-other-m
 Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1558113217689948251)
 > majkinetor scripts are awesome! It does everything (except coffee... for now)
 
-RustyNova at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1559936890927452192)
-> Perssonally I use the full string theory userscript. It's pretty great
-
-
 mudcrow at Discord
 
 > Credit Hoarder: this not so good. It does save me time in typing, as I add every AR I can,  but I feel I'm losing time overall, with how much time I spend correcting and checking everything (deletes a whole paragraph complaining about how bad it is, when it could be so much more).
