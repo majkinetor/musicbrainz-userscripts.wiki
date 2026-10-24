@@ -33,8 +33,8 @@ vzell at [MB forum](https://community.metabrainz.org/t/string-theory-and-other-m
 Lotheric at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1558113217689948251)
 > majkinetor scripts are awesome! It does everything (except coffee... for now)
 
-mudcrow at Discord
 
-> Credit Hoarder: this not so good. It does save me time in typing, as I add every AR I can,  but I feel I'm losing time overall, with how much time I spend correcting and checking everything (deletes a whole paragraph complaining about how bad it is, when it could be so much more).
+sound.and.vision at [MB Forum](https://community.metabrainz.org/t/string-theory-and-other-majkinetor-scripts/815740/88?u=majkinetor)
 
-*NOTE*: Coming from this guy, this is actually a praise. In the same topic he actually said _"Set recording comments for a release: This is the best script ever written. I feel I've lost years of my live, opening every bloody recording one at a time and typing out info in the disambiguation comment again and again and again."_ He should have used Falcon which does that in seconds, but its probaly for the best he did not 🥇 
+> man what a tool
+> we should definitely have a line marked on this stat page that shows when this tool came into use
