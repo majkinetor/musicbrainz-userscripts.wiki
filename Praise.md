@@ -39,3 +39,6 @@ sound.and.vision at [MB Forum](https://community.metabrainz.org/t/string-theory-
 > man what a tool
 >
 > we should definitely have a line marked on this stat page that shows when this tool came into use
+
+[spoon](https://cdn.discordapp.com/avatars/409152449824292864/ed495fb39e05f0a90df2b6bf11fbd410.webp?size=3072) at [Discord](https://discord.com/channels/937555302251905084/1193999163344564385/1575151602023534685)
+> got no idea what to even add to mc to make it better... it's just that good already
